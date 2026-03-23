@@ -1,16 +1,18 @@
-## Hi there 👋
+# Vanshpreet Singh
 
-<!--
-**vanshpreets638-code/vanshpreets638-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Python Developer | Fresher
 
-Here are some ideas to get you started:
+### Skills
+- Python
+- Basic SQL
+- APIs
+- Automation Scripts
+- File Handling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Projects
+- File Organizer Python
+- Password Strength Checker
+
+### GitHub
+https://github.com/vanshpreets638-code
 -->
